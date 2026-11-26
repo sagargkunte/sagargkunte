@@ -65,5 +65,8 @@
   <img src="https://skillicons.dev/icons?i=java,c,python,js,mongodb,expressjs,react,nodejs,typescript,spring,css,html,tailwind,googlecloud,git,github,vscode,postman,mysql,docker,aws,linux" />
 </p>
 
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sagargkunte&" alt="sagargkunte" /></p>
+<p align="center">
+  <a href="https://github.com/sagargkunte">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=sagargkunte&theme=dark" alt="Rajat's GitHub Streak" />
+  </a>
+</p>
